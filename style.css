@@ -1,0 +1,24 @@
+/* Stats Bar Styling */
+.stats-bar {
+    font-size: 0.85rem;
+    color: var(--violet-glow);
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+/* New Download Button styling */
+.btn-success {
+    background: #2a9d8f;
+    color: white;
+    box-shadow: 0 0 15px rgba(42, 157, 143, 0.4);
+}
+
+.btn-success:hover {
+    background: #264653;
+    transform: translateY(-2px);
+}
+
+/* Adjust layout alignment for RTL mode */
+html[dir="rtl"] .stats-bar {
+    text-align: right;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilingual Report Writer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <div class="container glass-panel">
+        <header>
+            <h1 id="app-title">Report & Assignment Writer</h1>
+            <button id="lang-toggle" class="btn btn-secondary">کوردی (Sorani)</button>
+        </header>
+
+        <main class="workspace">
+            <div class="input-group">
+                <label for="report-title" id="lbl-title">Document Title</label>
+                <input type="text" id="report-title" placeholder="Enter title here...">
+            </div>
+
+            <div class="input-group">
+                <label for="report-body" id="lbl-body">Content / Assignment Body</label>
+                <textarea id="report-body" rows="12" placeholder="Start writing your report..."></textarea>
+            </div>
+
+            <div class="stats-bar">
+                <span id="stat-words">Words: 0</span> | <span id="stat-chars">Characters: 0</span>
+            </div>
+
+            <div class="actions">
+                <button id="btn-clear" class="btn btn-danger">Clear</button>
+                <button id="btn-copy" class="btn btn-primary">Copy Text</button>
+                <button id="btn-download" class="btn btn-success">Download PDF</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
